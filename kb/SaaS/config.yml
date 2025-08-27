@@ -1,0 +1,32 @@
+industry: "SaaS"
+trackers:
+  - SOC2
+  - GDPR
+  - API
+  - deliverability
+  - Salesforce
+  - Snowflake
+  - pipeline velocity
+job_titles:
+  - VP Sales
+  - Head of RevOps
+  - Sales Manager
+  - Account Executive
+  - SDR
+  - CTO
+  - Head of Security
+integrations:
+  - Salesforce
+  - HubSpot
+  - Snowflake
+  - dbt
+  - Looker
+  - Slack
+compliance:
+  - SOC2
+  - GDPR
+  - ISO27001
+tone:
+  - data-driven
+  - API-first
+  - multi-tenant

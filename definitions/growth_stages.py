@@ -1,0 +1,1 @@
+GROWTH_STAGES = ["Seed", "Series A", "Series B", "Series C", "Public"]

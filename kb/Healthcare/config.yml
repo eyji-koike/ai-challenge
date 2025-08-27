@@ -1,0 +1,28 @@
+industry: "Healthcare"
+trackers:
+  - HIPAA
+  - PHI
+  - BAA
+  - EMR
+  - EHR
+  - HL7
+  - FHIR
+  - security review
+job_titles:
+  - VP Clinical Operations
+  - Director of IT
+  - Security Officer
+  - Data Architect
+  - Procurement Lead
+integrations:
+  - Epic
+  - Cerner
+  - HL7
+  - FHIR
+compliance:
+  - HIPAA
+  - HITECH
+tone:
+  - patient-centric
+  - risk-aware
+  - regulated

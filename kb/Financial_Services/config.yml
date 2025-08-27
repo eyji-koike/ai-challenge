@@ -1,0 +1,28 @@
+industry: "Financial Services"
+trackers:
+  - SEC
+  - FINRA
+  - SOX
+  - audit trail
+  - data lineage
+  - RPO
+  - RTO
+job_titles:
+  - CRO
+  - Director of Compliance
+  - Risk Manager
+  - Head of Data Governance
+  - Sales Manager
+integrations:
+  - Oracle
+  - Kafka
+  - Tableau
+  - ServiceNow
+compliance:
+  - SEC
+  - FINRA
+  - SOX
+tone:
+  - governed
+  - auditable
+  - high-availability

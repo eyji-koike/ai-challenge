@@ -1,0 +1,3 @@
+# Integration Guidance
+Data often flows from core systems (Oracle) with streaming via Kafka; analytics in Tableau; 
+ticketing/approvals tracked in ServiceNow. Change control and peer review are mandatory.

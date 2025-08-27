@@ -1,0 +1,1 @@
+SENIORITY = ["IC", "Manager", "Director", "VP", "C‑level"]
