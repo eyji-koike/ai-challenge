@@ -1,0 +1,36 @@
+id,company_id,full_name,title,seniority,email
+23f8eb35-c9f8-43f8-87fe-f5a44d94a77d,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,John Smith,Risk Manager,IC,john.smith@eclipsefinancial.com
+f85db7ec-f9d5-4a55-ba36-c3ccfbc41c6c,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,Jane Doe,Director of Compliance,Manager,jane.doe@eclipsefinancial.com
+3fcabfe5-2a44-4d46-a6df-dc7d43a5a41b,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,Bob Johnson,Head of Data Governance,Director,bob.johnson@eclipsefinancial.com
+7c9a7ab5-d9d4-46c6-a8ed-b5ce1a44c7f2,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,Alice Brown,Sales Manager,VP,alice.brown@eclipsefinancial.com
+bca56af9-c44a-47d4-ab8a-f2f6f5c3a8ef,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,Mike Davis,CRO,C-level,mike.davis@eclipsefinancial.com
+1e9a5d34-f8f4-44ca-a3da-d94ec6cfa73b,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,Sarah Lee,Risk Manager,IC,sarah.lee@eclipsefinancial.com
+8c34ae77-5a5d-4f6a-86fe-f3d35f9d2b44,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,Tommy Martin,Head of Data Governance,Director,tommy.martin@eclipsefinancial.com
+9a8cd77f-d5d4-47eb-83ef-c3dd4c85b54c,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,Laura Taylor,Sales Manager,Manager,laura.taylor@eclipsefinancial.com
+4eb75db6-cd55-47a8-b3fc-d9b1a5c53a14,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,Richard Hall,Director of Compliance,Manager,richard.hall@eclipsefinancial.com
+c53df0ed-e41c-47ec-a54e-65dd8f77f1d9,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,First Last,Director of Compliance,Manager,first.last@apexfinserve.com
+34a94b44-cc85-4f8d-a9da-d0c6e5f8a7a2,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,Second Last,Risk Manager,Manager,second.last@apexfinserve.com
+a6a4a8ed-1f7e-44c3-a0d5-bb45f2ce4e31,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,Third Last,Sales Manager,Manager,third.last@apexfinserve.com
+a4c45be8-1d11-41f3-b9df-c5bb0e4c2cc6,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,Fourth Last,Head of Data Governance,Director,fourth.last@apexfinserve.com
+2e6b1f93-41c3-4a7b-a0d9-ea43f3db3f5a,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,Fifth Last,CRO,VP,fifth.last@apexfinserve.com
+4bfc6e8a-3e5c-49ad-b9d2-c9f7dbaf0f55,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,Sixth Last,Director of Compliance,Manager,sixth.last@apexfinserve.com
+d4e8a2f5-1cfc-40b7-b93f-a0ac9b3c41ad,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,Seventh Last,Risk Manager,Manager,seventh.last@apexfinserve.com
+a6b93bda-a1d5-4f8c-b56e-f9af3a7b0a85,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,Eighth Last,Head of Data Governance,Director,eighth.last@apexfinserve.com
+5f4c2f47-4c33-45ed-a63e-e1a91a9446df,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,Emily Patel,Risk Manager,IC|Manager,emily.patel@nexuscapital.com
+9e5f6d41-5b2a-4c14-a3db-f45f1ac8ebda,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,Rajesh Rao,Sales Manager,Manager|VP,rajesh.rao@nexuscapital.com
+4c5a6d43-47f9-4e45-a2a1-e48b7ddfc94e,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,Sophia Lee,Head of Data Governance,Director|C-level,sophia.lee@nexuscapital.com
+2f4e5d42-46f9-4a45-a6d1-e48b7ddfc94e,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,Michael Brown,CRO,C-level,michael.brown@nexuscapital.com
+6d4e5d41-46f9-4a45-a2a1-e48b7ddfc94e,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,David Kim,Director of Compliance,Director|VP,david.kim@nexuscapital.com
+8e4c2f47-4c33-45ed-a63e-e1a91a9446df,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,Laura Garcia,Head of Data Governance,Director|C-level,laura.garcia@nexuscapital.com
+5e4f6d41-5b2a-4c14-a3db-f45f1ac8ebda,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,Kevin Chen,Risk Manager,IC|Manager,kevin.chen@nexuscapital.com
+4e5f6d41-46f9-4a45-a2a1-e48b7ddfc94e,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,James Martin,Sales Manager,Manager|VP,james.martin@nexuscapital.com
+6e4c2f47-4c33-45ed-a63e-e1a91a9446df,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,Karen Thompson,Director of Compliance,Director|VP,karen.thompson@nexuscapital.com
+f77b34aa-f0eb-48f2-b4d8-7dd8a93da5ac,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Alexandre Dupont,Risk Manager,Manager,alexandre.dupont@pinnaclefinancial.com
+9e4f5c1b-ee6d-4467-b0a5-0e3a43d2c4ca,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Julien Martin,Director of Compliance,Director,julien.martin@pinnaclefinancial.com
+b2f4e8b1-6a9f-4c5f-a45d-d74ec44e3c47,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Sophie Lefebvre,Head of Data Governance,Director,sophie.lefebvre@pinnaclefinancial.com
+f5c0a6ad-4a7a-44d3-a2b8-fdbaa85c9f51,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Pierre Gouin,Sales Manager,Manager,pierre.gouin@pinnaclefinancial.com
+85f6bfc7-f9e8-42c4-a41a-d5f2e1d43c3b,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Léonard Durand,CRO,VP,leonard.durand@pinnaclefinancial.com
+4ad8ecf3-6b1d-46da-b94c-fdf0e9a5c9db,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Marie-Claire Rousseau,Head of IT,Director,marie-claire.rousseau@pinnaclefinancial.com
+1f4e6c5b-1a7d-4638-9ebf-a6a7bb76cd14,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Thierry Lefort,Risk Manager,Manager,thierry.lefort@pinnaclefinancial.com
+8e1f3c5f-5d9a-4d6c-a55c-cd93f15bfc34,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Guillaume Dujardin,Director of Technology,Director,guillaume.dujardin@pinnaclefinancial.com
+6f7a4bb9-8d1e-44ef-a5db-d2dd4cbe3c33,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,Antoine Bertrand,Head of Compliance,Director,antoine.bertrand@pinnaclefinancial.com

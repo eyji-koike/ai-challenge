@@ -1,0 +1,6 @@
+id,company_id,owner_id,stage,health,value,start_date,close_date
+uuid11,uuid1,01137d8e-a1fb-43b0-bfe2-5eff4d111923,Prospecting,Positive,80000,2023-03-01,
+uuid12,uuid1,594053ed-6257-4d42-a34e-2061b28eba24,Demo/Presentation,Neutral,50000,2023-02-15,
+uuid1,uuid2,96b4fbce-f777-4a4e-8761-308ccc7e2c09,Prospecting,Positive,15000,2023-02-20,2023-03-22
+uuid2,uuid2,84d8101d-41a1-491f-8b96-521781ccbca6,Qualified,Neutral,40000,2023-01-15,
+uuid3,uuid2,594053ed-6257-4d42-a34e-2061b28eba24,Demo/Presentation,Positive,60000,2023-03-01,

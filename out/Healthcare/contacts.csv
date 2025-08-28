@@ -1,0 +1,18 @@
+id,company_id,full_name,title,seniority,email
+uuid1,uuid2,Emily Chen,Director of IT,Manager,emily.chen@patientpal.com
+uuid3,uuid2,David Kim,Data Architect,IC,david.kim@patientpal.com
+uuid4,uuid2,Sarah Taylor,Procurement Lead,Director,sarah.taylor@patientpal.com
+uuid5,uuid2,Michael Brown,Security Officer,VP Clinical Operations,michael.brown@patientpal.com
+uuid6,uuid2,Jessica Martin,Director of Healthcare IT,Manager,jessica.martin@patientpal.com
+uuid7,uuid2,Andrew Lee,Data Integration Specialist,IC,andrew.lee@patientpal.com
+uuid8,uuid2,Lauren Patel,Clinical Operations Analyst,Director,lauren.patel@patientpal.com
+uuid9,uuid2,Christopher Hall,IT Project Manager,Manager,christopher.hall@patientpal.com
+uuid2,uuid1,Emily Chen,Data Architect,Director,emily.chen@MedTechX.com
+uuid3,uuid1,Mark Davis,Security Officer,Manager,mark.davis@MedTechX.com
+uuid4,uuid1,Sophia Patel,Director of IT,Director,sophia.patel@MedTechX.com
+uuid5,uuid1,Jackson Lee,VP Clinical Operations,VP,jackson.lee@MedTechX.com
+uuid6,uuid1,Ava Martin,Procurement Lead,Manager,ava.martin@MedTechX.com
+uuid7,uuid1,Liam Nguyen,Security Officer,IC,liam.nguyen@MedTechX.com
+uuid8,uuid1,Olivia Hall,Director of IT,Director,olivia.hall@MedTechX.com
+uuid9,uuid1,Ethan Kim,Data Architect,Manager,ethan.kim@MedTechX.com
+uuid10,uuid1,Isabella Rodriguez,VP Clinical Operations,VP,isabella.rodriguez@MedTechX.com

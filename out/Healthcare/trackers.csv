@@ -1,0 +1,79 @@
+activity_id,company_id,deal_id,tracker,industry
+93f58a58-6912-4593-98e4-63a76fb6f803,uuid2,uuid1,HIPAA,Healthcare
+0699ca3b-7695-407b-b277-98dab9c79069,uuid2,uuid1,PHI,Healthcare
+ccc90927-ce4d-4b17-9e6f-640d92b85c6a,uuid2,uuid1,BAA,Healthcare
+ccc90927-ce4d-4b17-9e6f-640d92b85c6a,uuid2,uuid1,EMR,Healthcare
+f7c3fd0f-8352-4c4f-93e4-39fde3fe223e,uuid2,uuid1,HL7,Healthcare
+2822744c-1c46-4b6e-a353-6222683b8689,uuid2,uuid1,FHIR,Healthcare
+fe499da6-837c-49b7-bd03-8378fca87330,uuid2,uuid1,EHR,Healthcare
+70e0ccdf-40c1-4676-9294-be662feb53ea,uuid2,uuid1,HIPAA,Healthcare
+408c58fb-a2a9-402c-8ed3-9c71e25f6137,uuid2,uuid1,BAA,Healthcare
+93a0235f-2ce1-4241-a369-57ac23171724,uuid1,uuid12,HIPAA,Healthcare
+fa539b73-1be5-4a42-8c2d-97f0d675347a,uuid1,uuid12,PHI,Healthcare
+f66b897a-8471-44a1-b79f-71db1b3db9fb,uuid1,uuid12,BAA,Healthcare
+f66b897a-8471-44a1-b79f-71db1b3db9fb,uuid1,uuid12,security review,Healthcare
+222b0450-db6f-4a2b-8c1a-1d12e84d604e,uuid1,uuid12,EMR,Healthcare
+6ee9047a-2c65-4627-a981-0a7f9de65cf4,uuid1,uuid12,training plans,Healthcare
+bf372ef2-18e5-4fd8-aa4d-5ec1030af2c2,uuid1,uuid12,EHR,Healthcare
+d058f892-2086-4b7a-8060-614c69fbc8c4,uuid1,uuid12,Epic,Healthcare
+a2bbcb7b-e7cd-4324-a50f-23eb69aa024d,uuid1,uuid12,pricing,Healthcare
+86bccc82-881b-48bb-a29c-45d0a61c950b,uuid1,uuid11,EMR,Healthcare
+86bccc82-881b-48bb-a29c-45d0a61c950b,uuid1,uuid11,EHR,Healthcare
+01246ef7-81b0-4a19-b1a9-8229b2061378,uuid1,uuid11,HL7,Healthcare
+01246ef7-81b0-4a19-b1a9-8229b2061378,uuid1,uuid11,FHIR,Healthcare
+0e0b2b1f-5470-4410-83ae-4a9b744c4155,uuid1,uuid11,HIPAA,Healthcare
+0e0b2b1f-5470-4410-83ae-4a9b744c4155,uuid1,uuid11,PHI,Healthcare
+0bac4a3a-2c30-4b34-95e5-cbd3b25a9af8,uuid1,uuid11,BAA,Healthcare
+0bac4a3a-2c30-4b34-95e5-cbd3b25a9af8,uuid1,uuid11,security review,Healthcare
+0b11b620-159b-4e71-9995-883e6efe8c8b,uuid1,uuid11,compliance,Healthcare
+5d97bacf-9341-489f-9971-e4d8117ab488,uuid1,uuid11,EMR,Healthcare
+5d97bacf-9341-489f-9971-e4d8117ab488,uuid1,uuid11,EHR,Healthcare
+329b74b5-5e91-492d-bbc7-86769af4bd30,uuid1,uuid11,ROI,Healthcare
+329b74b5-5e91-492d-bbc7-86769af4bd30,uuid1,uuid11,cost,Healthcare
+77f08308-758c-4196-8518-e206dca9bb61,uuid1,uuid11,POC,Healthcare
+77f08308-758c-4196-8518-e206dca9bb61,uuid1,uuid11,integration,Healthcare
+7f7b769b-7baa-4a52-9723-21a790b2357a,uuid1,uuid11,integration,Healthcare
+7f7b769b-7baa-4a52-9723-21a790b2357a,uuid1,uuid11,proposal,Healthcare
+7462b2a9-eb83-4547-9731-14234a2766bc,uuid1,uuid11,implementation,Healthcare
+7462b2a9-eb83-4547-9731-14234a2766bc,uuid1,uuid11,plan,Healthcare
+4b299e92-c257-419e-bf28-c4d056f8974d,uuid2,uuid2,HIPAA,Healthcare
+4b299e92-c257-419e-bf28-c4d056f8974d,uuid2,uuid2,PHI,Healthcare
+2710dbf2-a2e1-4a98-a674-1fd6adca3eb8,uuid2,uuid2,EMR,Healthcare
+2710dbf2-a2e1-4a98-a674-1fd6adca3eb8,uuid2,uuid2,EHR,Healthcare
+fc783297-1aaf-4f13-8372-70f56281450d,uuid2,uuid2,HL7,Healthcare
+fc783297-1aaf-4f13-8372-70f56281450d,uuid2,uuid2,FHIR,Healthcare
+44e41ed6-e6fe-43d7-bc7c-90266e702029,uuid2,uuid2,BAA,Healthcare
+44e41ed6-e6fe-43d7-bc7c-90266e702029,uuid2,uuid2,security review,Healthcare
+ef10c627-f0a9-4908-8858-5a884a924881,uuid2,uuid2,HIPAA,Healthcare
+ef10c627-f0a9-4908-8858-5a884a924881,uuid2,uuid2,PHI,Healthcare
+5e0159b6-d187-4590-acfe-6f146cbbd595,uuid2,uuid2,EMR,Healthcare
+5e0159b6-d187-4590-acfe-6f146cbbd595,uuid2,uuid2,EHR,Healthcare
+9415761a-96f6-40f4-a9d3-0356240dfd65,uuid2,uuid2,HL7,Healthcare
+9415761a-96f6-40f4-a9d3-0356240dfd65,uuid2,uuid2,FHIR,Healthcare
+749e4ce3-f52e-4436-b894-2b62e0060f2d,uuid2,uuid2,BAA,Healthcare
+749e4ce3-f52e-4436-b894-2b62e0060f2d,uuid2,uuid2,security review,Healthcare
+37b6d3f4-b05c-47d1-a1f5-e903bce4c023,uuid2,uuid2,HIPAA,Healthcare
+37b6d3f4-b05c-47d1-a1f5-e903bce4c023,uuid2,uuid2,PHI,Healthcare
+e47ec4da-d70c-45a4-b29f-beebdf91d353,uuid2,uuid3,HIPAA,Healthcare
+e47ec4da-d70c-45a4-b29f-beebdf91d353,uuid2,uuid3,PHI,Healthcare
+48d1ffb0-20d3-40be-b784-1a0935e5337a,uuid2,uuid3,PHI,Healthcare
+cf8af064-2bfb-45cd-b1ac-ce646b78d6ec,uuid2,uuid3,HIPAA,Healthcare
+cf8af064-2bfb-45cd-b1ac-ce646b78d6ec,uuid2,uuid3,PHI,Healthcare
+5e6dfe19-e860-4987-beae-e425fe4d1a51,uuid2,uuid3,HL7,Healthcare
+5e6dfe19-e860-4987-beae-e425fe4d1a51,uuid2,uuid3,FHIR,Healthcare
+fcad4504-70a0-4ffe-8db9-4f55b87a0f7a,uuid2,uuid3,HL7,Healthcare
+fcad4504-70a0-4ffe-8db9-4f55b87a0f7a,uuid2,uuid3,FHIR,Healthcare
+546037a2-e2a5-454e-8db3-3d0d68bfcd98,uuid2,uuid3,security review,Healthcare
+546037a2-e2a5-454e-8db3-3d0d68bfcd98,uuid2,uuid3,logs,Healthcare
+2b5e6cdf-2a93-4e0d-bb08-2af43c7a8ade,uuid2,uuid3,HIPAA,Healthcare
+2b5e6cdf-2a93-4e0d-bb08-2af43c7a8ade,uuid2,uuid3,PHI,Healthcare
+c87543e0-d3d3-4935-a557-6989288f8ef5,uuid2,uuid3,HL7,Healthcare
+c87543e0-d3d3-4935-a557-6989288f8ef5,uuid2,uuid3,FHIR,Healthcare
+2318799a-0bcd-4c05-9e9b-6b20b335f1a3,uuid2,uuid3,HIPAA,Healthcare
+2318799a-0bcd-4c05-9e9b-6b20b335f1a3,uuid2,uuid3,PHI,Healthcare
+0a3ad0bb-3b0a-4e33-8c3f-a3388af10b34,uuid2,uuid3,security review,Healthcare
+0a3ad0bb-3b0a-4e33-8c3f-a3388af10b34,uuid2,uuid3,logs,Healthcare
+6d572ef8-4698-418f-b964-0dc314dd8c3c,uuid2,uuid3,HIPAA,Healthcare
+6d572ef8-4698-418f-b964-0dc314dd8c3c,uuid2,uuid3,PHI,Healthcare
+865deb16-f177-4fd8-ae29-d534afec3296,uuid2,uuid3,HL7,Healthcare
+865deb16-f177-4fd8-ae29-d534afec3296,uuid2,uuid3,FHIR,Healthcare

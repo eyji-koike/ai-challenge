@@ -1,0 +1,3 @@
+id,name,industry,size_label,employees,growth_stage,city,country
+uuid1,MedTechX,Healthcare,Mid-Market,250,Series B,Boston,United States
+uuid2,PatientPal,Healthcare,Small,15,Seed,San Francisco,United States

@@ -1,0 +1,12 @@
+id,company_id,owner_id,stage,health,value,start_date,close_date
+c5d8f0cd-a5da-41ca-94b7-c76f34bead46,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,cd3c3169-9051-4cb2-8425-928e296cda75,Prospecting,Positive,12000,2022-06-01,2022-07-31
+d4e7a8c6-cf45-4d54-a1f9-daf34b1d1a5c,7eb5b6d4-93ea-45a2-bce9-d1e7f5d3cfe9,cd3c3169-9051-4cb2-8425-928e296cda75,Qualified,Neutral,24000,2022-06-15,2022-08-31
+b2e54e35-8a14-4d65-a6fe-cb41f0e1dd33,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,613b6cd5-1ac6-4240-b434-b935f7055c4f,Prospecting,Positive,25000,2023-03-01,2023-06-30
+e39a44d0-c7b2-4be1-b5e6-e8f9ddfcfbd2,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,0304b519-9804-4b3e-84a3-fa413e38c36b,Qualified,Neutral,40000,2023-04-01,2023-07-31
+d6a5f7df-d8da-4e9c-a15b-fc2cbe1f9bd0,9a5d78e4-6b3f-45c1-a37f-b7b0bb93f2be,613b6cd5-1ac6-4240-b434-b935f7055c4f,Demo/Presentation,Positive,60000,2023-05-01,2023-08-31
+9a96c75e-d2a5-41e4-89be-8b5f9f8b6fe7,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,cda60524-e547-4cdd-87e2-947b021a23c3,Prospecting,Positive,25000,2023-01-15,2023-02-20
+94a5d3b2-b7ed-43c8-a4e0-cf1cd74f0b6a,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,f5cb199d-c096-4b34-aa58-41f5333607f3,Qualified,Neutral,40000,2023-01-20,2023-03-15
+a85b2e4c-f5cd-4c1f-b8ce-d2f6d0c7da13,8af6c7ce-5d44-4e34-b9f3-c1a0b1a21a3c,48bc4a2f-e702-493e-b8d0-c0aaa653dfb8,Demo/Presentation,Positive,60000,2023-02-01,2023-04-15
+2c0d77a1-f3fa-48ed-b3cd-54d5c5d55ac9,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,cda60524-e547-4cdd-87e2-947b021a23c3,Prospecting,Positive,25000,2023-03-01,
+4f5d1d85-f8a9-44c7-a0e6-d74a2daeb43b,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,cd3c3169-9051-4cb2-8425-928e296cda75,Qualified,Neutral,40000,2023-04-15,
+f6a7d5b4-d8a1-46c2-a9e8-85fbc41bb1cc,6b5f4f6a-8ce4-4c15-a9d1-3e7b3c45d07a,4674cb70-0bfd-4763-b8a8-840dec2466f2,Demo/Presentation,Positive,80000,2023-06-01,
