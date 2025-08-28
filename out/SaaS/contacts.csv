@@ -1,0 +1,19 @@
+id,company_id,full_name,title,seniority,email
+6a35a0c8-a4ac-4dcd-b9ec-f9be4efeb6a2,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,Emily Chen,Account Executive,AE,emily.chen@FathomData.com
+7e4f6cda-df44-40ac-b56d-e5a8ec66f6d3,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,Michael Patel,SDR,SDR,michael.patel@FathomData.com
+4cbe5e21-b8ce-44f8-a3dd-d4c7dafe8e6a,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,Ruth Jenkins,VP Sales,VP,ruth.jenkins@FathomData.com
+f23ce4aa-fcda-40be-b5db-af94e9c8d7fe,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,David Kim,Head of RevOps,HO,david.kim@FathomData.com
+6ccf94ee-1e44-4bfc-a8c9-fb5e34f53da2,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,Sarah Lee,Sales Manager,SM,sarah.lee@FathomData.com
+a45f4f12-f7e4-46b0-98db-8c5ac1d9e76b,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,John Smith,CTO,CTO,john.smith@FathomData.com
+94eb5f4c-d2e8-4631-b8ee-5e8ad3d9a7aa,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,Karen Brown,Head of Security,HO,karen.brown@FathomData.com
+4b3f0da8-a4e5-433d-bc35-e1c93cdcc53a,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,Kevin White,Head of Marketing,HM,kevin.white@FathomData.com
+d53e4f69-5d39-443a-a94e-ec35dd5bb74a,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Ava Brown,Account Executive,IC,ava.brown@cloudify.com
+e2a5bfc9-c45d-4f3c-b4db-eb77d6a1ec8e,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Samantha Taylor,Head of RevOps,Manager,samantha.taylor@cloudify.com
+a8c9e5f4-cb45-46d3-9342-bd0af63ba6be,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Michael Davis,VP Sales,VP,michael.davis@cloudify.com
+d9a5e0c1-f2f4-47b6-a3e8-b7a3fc9c23be,e5c9d2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Emily Lee,CTO,C-level,emily.lee@cloudify.com
+ebd9a5c1-f2f4-47b6-a3e8-b7a3fc9c23be,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Kevin White,Head of Security,Director,kevin.white@cloudify.com
+e4a5d0c1-f2f4-47b6-a3e8-b7a3fc9c23be,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Jessica Kim,Sales Manager,Manager,jessica.kim@cloudify.com
+a2e9d0c1-f2f4-47b6-a3e8-b7a3fc9c23be,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,David Harris,SDR,IC,david.harris@cloudify.com
+e5a9d0c1-f2f4-47b6-a3e8-b7a3fc9c23be,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Lauren Martin,Head of RevOps,Manager,lauren.martin@cloudify.com
+d2a9d0c1-f2f4-47b6-a3e8-b7a3fc9c23be,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Robert Jackson,Account Executive,IC,robert.jackson@cloudify.com
+e9a5d0c1-f2f4-47b6-a3e8-b7a3fc9c23be,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,Sarah Lee,Head of Security,Director,sarah.lee@cloudify.com

@@ -1,25 +1,19 @@
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import csv
-from dataclasses import asdict
 from datetime import datetime, timedelta
 import json
 import os
 import random
 import re
-from typing import Callable, Dict, List, Tuple
+from typing import List
 import uuid
 
-from definitions.company_sizes import COMPANY_SIZES
 from definitions.csv_fields import FIELDS_ACTIVITIES, FIELDS_COMPANIES, FIELDS_CONTACTS, FIELDS_DEALS, FIELDS_REPS
-from definitions.data_structures import Activity, Company, Contact, Deal, SalesRep
-from definitions.growth_stages import GROWTH_STAGES
-from definitions.health import HEALTH
-from definitions.name_seeds import FIRST_NAMES, LAST_NAMES
-from definitions.personas import PERSONAS
-from definitions.pipeline_stages import PIPELINE_STAGES
 from definitions.schemas import SCHEMA_COMPANIES, SCHEMA_CONTACTS, SCHEMA_DEALS, SCHEMA_THREAD
 from knowledge_base import KB
 from llm import LLMFn, build_llm
+from utils import cached_call_json
 
 class Pipeline:
     def __init__(self, kb: KB, llm: LLMFn, out: str, timeout: int = 180):
@@ -74,15 +68,16 @@ class Pipeline:
 
 
     # --- Stage 2: Contacts per company
-    def gen_contacts(self, industry: str):
+    def gen_contacts(self, industry: str, workers: int, cache_dir: str):
         titles = self.kb.cfg.get("job_titles", [])
-        for comp in self.companies:
+
+        def contacts_for_company(company):
             context = self._retrieve(f"{industry} buyer roles titles objections")
             contacts_template =f"""
             Industry: {industry}
 
             Company:
-            {json.dumps(comp)}
+            {json.dumps(company)}
 
             Return EXACTLY this JSON shape:
             {SCHEMA_CONTACTS}    
@@ -104,23 +99,30 @@ class Pipeline:
             """
             sys = {"role":"system","content":"You are a JSON API. Respond with VALID JSON only. No comments, no code fences, no prose."}
             user = {"role":"user","content": contacts_template}
-            obj = self._call_obj(sys, user, required_keys=["company_id","contacts"])
-            self.contacts_by_company[obj["company_id"]] = obj["contacts"]
+            obj = cached_call_json(cache_dir, stage="contacts", fn=self.llm, sys_msg=sys, user_msg=user, expect_object=True, required_keys=["company_id","contacts"])
+            return obj["company_id"], obj["contacts"]
+
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            futs = [ex.submit(contacts_for_company, comp) for comp in self.companies]
+            for f in as_completed(futs):
+                cid, contacts = f.result()
+                self.contacts_by_company[cid] = contacts
 
 
     # --- Stage 3: Deals per company
-    def gen_deals(self, industry: str):
-        for comp in self.companies:
+    def gen_deals(self, industry: str, workers: int, cache_dir: str):
+
+        def deals_for_company(company):
             reps = random.sample(self.sales_reps, k=min(3, len(self.sales_reps)))
             context = self._retrieve(f"{industry} sales cycle durations deal values pipeline stages")
             deals_template = f"""
             Industry: {industry}
 
             Company:
-            {json.dumps(comp)}
+            {json.dumps(company)}
 
             Contacts:
-            {json.dumps(self.contacts_by_company.get(comp['id'], []))}
+            {json.dumps(self.contacts_by_company.get(company['id'], []))}
 
             Sales reps:
             {json.dumps(reps)}
@@ -142,63 +144,93 @@ class Pipeline:
 
             sys = {"role":"system","content":"You are a JSON API. Respond with VALID JSON only. No comments, no code fences, no prose."}
             user = {"role":"user","content": deals_template}
-            obj = self._call_obj(sys, user, required_keys=["company_id","deals"])
-            self.deals_by_company[obj["company_id"]] = obj["deals"]
+            obj = cached_call_json(cache_dir, stage="deals", fn=self.llm, sys_msg=sys, user_msg=user, expect_object=True, required_keys=["company_id","deals"])
+            return obj["company_id"], obj["deals"]
+        
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            futs = [ex.submit(deals_for_company, comp) for comp in self.companies]
+            for f in as_completed(futs):
+                cid, deals = f.result()
+                self.deals_by_company[cid] = deals
+
+
 
 
     # --- Stage 4: Thread per deal
-    def gen_threads(self, industry: str):
+    def gen_threads(self, industry: str, workers: int, cache_dir: str):
         trackers = self.kb.cfg.get("trackers", [])
         integ = self.kb.cfg.get("integrations", [])
         comp_terms = self.kb.cfg.get("compliance", [])
-        context = self._retrieve(f"{industry} objections integrations compliance {','.join(trackers[:3])}")
+        
+
+        tasks = []
         for comp in self.companies:
             contacts = self.contacts_by_company.get(comp["id"], [])
-            deals = self.deals_by_company.get(comp["id"], [])
-            primary = contacts[0] if contacts else None
-            for deal in deals:
-                email_thread_template = f"""
-                company:
-                {json.dumps({k:comp[k] for k in ['id','name','industry','size_label','employees','city','country']})}
+            if not contacts:
+                continue
+            primary = contacts[0]
+            for deal in self.deals_by_company.get(comp["id"], []):
+                tasks.append((comp, deal, primary))
 
-                arc: 
-                Create 8-12 messages alternating rep/prospect; include two meetings (Discovery ~3, Demo ~7); advance stages only if realistic. Use short sections for readability: Summary / Key points / Next step. Vary subjects
-                
-                primary contact:
-                {json.dumps(primary)}
+        def thread_for_deal(comp, deal, primary):
+            context = self._retrieve(f"{industry} objections integrations compliance {','.join(trackers[:3])}")
+            email_thread_template = f"""
+            company:
+            {json.dumps({k:comp[k] for k in ['id','name','industry','size_label','employees','city','country']})}
 
-                deal:
-                {json.dumps(deal)}
+            arc: 
+            Create 9-11 messages alternating rep/prospect; include two meetings (Discovery ~3, Demo ~7); advance stages only if realistic. For each message, include a concise `summary` (1–2 sentences). `body` should be natural prose (no headings/lists). Vary subjects.
 
-                Allowed integrations: 
-                {', '.join(integ)}
+            
+            primary contact:
+            {json.dumps(primary)}
 
-                Compliance: 
-                {', '.join(comp_terms)}
+            deal:
+            {json.dumps(deal)}
 
-                Trackers (1-2 per message, naturally): {trackers}
+            Allowed integrations: 
+            {', '.join(integ)}
 
-                Retrieved context:
-                {[f"[p{i+1}] {p}" for i,p in enumerate(context)]}
+            Compliance: 
+            {', '.join(comp_terms)}
 
-                Return EXACTLY this JSON shape:
-                {SCHEMA_THREAD}
+            Trackers (1-2 per message, naturally): {trackers}
 
-                Constraints:
+            Retrieved context:
+            {[f"[p{i+1}] {p}" for i,p in enumerate(context)]}
+
+            Return EXACTLY this JSON shape:
+            {SCHEMA_THREAD}
+
+            Constraints:
                 - 8-12 messages alternating rep/prospect; include 2 meetings: Discovery (~step 3) and Demo (~step 7).
                 - Advance stage only when realistic based on replies.
                 - Include 1–2 trackers from the allowed list exactly once per message if natural.
                 - Email subjects must vary and be specific.
-                - Use short sections inside bodies for readability: Summary / Key points / Next step.
+                - For every message, include `summary` (1–2 sentences). The `body` must be normal email/meeting prose — DO NOT include headings like "Summary:" or lists.
 
-                Output ONLY the JSON object above. Do not include markdown.
+            Output ONLY the JSON object above. Do not include markdown.
 
-                """
+            """
 
-                sys = {"role":"system","content":"You are a precise B2B conversation writer. Output ONLY the requested JSON. No comments."}
-                user = {"role":"user","content": email_thread_template}
-                thread = self._call_obj(sys, user, required_keys=["thread_id","sequence","company","deal"])
-                self.threads.append(thread)
+            sys = {"role":"system","content":"You are a precise B2B conversation writer. Output ONLY the requested JSON. No comments."}
+            user = {"role":"user","content": email_thread_template}
+            thread = cached_call_json(
+                cache_dir=cache_dir,
+                stage="thread",
+                fn=self.llm,
+                sys_msg=sys,
+                user_msg=user,
+                expect_object=True,
+                required_keys=["thread_id","sequence","company","deal"],
+            )
+            return thread
+        
+        self.threads = []
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            futs = [ex.submit(thread_for_deal, comp, deal, primary) for comp, deal, primary in tasks]
+            for f in as_completed(futs):
+                self.threads.append(f.result())
 
 
     # -----------------
@@ -215,7 +247,6 @@ class Pipeline:
             data = json.loads(txt)
         except Exception as e:
         # one retry with a stricter instruction
-            print(e)
             user2 = {**user, "content": user["content"] + "\n\nIMPORTANT: Output valid JSON only."}
             data = json.loads(self.llm([sys, user2]))
         if key not in data: raise RuntimeError(f"Missing key '{key}' in LLM output")
@@ -228,7 +259,6 @@ class Pipeline:
         try:
             data = json.loads(txt)
         except Exception as e:
-            print(e)
             user2 = {**user, "content": user["content"] + "\n\nIMPORTANT: Output valid JSON only."}
             data = json.loads(self.llm([sys, user2]))
         for k in required_keys:
@@ -268,14 +298,14 @@ class Pipeline:
                 "stage_at_send": msg.get("stage_at_send",""),
                 "health_at_send": msg.get("health_at_send",""),
                 "outcome": msg.get("outcome",""),
-                "summary": summary_of(msg.get("body") or ("\n".join(msg.get("agenda",[])) + "\n" + (msg.get("notes") or "")))
+                "summary": (msg.get("summary") or summary_of(msg.get("body") or ("\n".join(msg.get("agenda",[])) + "\n" + (msg.get("notes") or ""))))
                 }
                 if msg["type"] == "email":
                     row = {**base, "type":"email", "subject": msg.get("subject",""), "body": msg.get("body",""), "participants":""}
                     email_rows.append(row); activities_rows.append(row)
                 else:
-                    body = "Agenda:\n- " + "\n- ".join(msg.get("agenda", [])) + "\n\nNotes:\n" + (msg.get("notes") or "")
-                    row = {**base, "type":"meeting", "subject": f"Meeting", "body": body, "participants":""}
+                    body = msg.get("body") or ("Agenda:\n- " + "\n- ".join(msg.get("agenda", [])) + ("\n\nNotes:\n" + (msg.get("notes") or "") if msg.get("notes") else ""))
+                    row = {**base, "type":"meeting", "subject": "Meeting", "body": body, "participants":""}
                     meeting_rows.append(row); activities_rows.append(row)
                 for tr in msg.get("trackers", []):
                     tracker_rows.append({"activity_id": row["id"], "company_id": company_id, "deal_id": deal_id, "tracker": tr, "industry": th["company"]["industry"]})
@@ -284,6 +314,7 @@ class Pipeline:
         def dump(path, rows, fields):
             with open(path, "w", newline="", encoding="utf-8") as f:
                 w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); [w.writerow(r) for r in rows]
+
         dump(os.path.join(self.out, "companies.csv"), companies_rows, FIELDS_COMPANIES)
         dump(os.path.join(self.out, "contacts.csv"), contacts_rows, FIELDS_CONTACTS)
         dump(os.path.join(self.out, "sales_reps.csv"), reps_rows, FIELDS_REPS)
@@ -307,25 +338,27 @@ def main():
     ap.add_argument("--llm", type=str, required=True, help="ollama:<model> or openai:<model>")
     ap.add_argument("--api_key", type=str, help="OpenAI key if using openai backend")
     ap.add_argument("--out", type=str, default="./out")
-    ap.add_argument("--timeout", type=int, default=900)
+    ap.add_argument("--timeout", type=int, default=9000)
     ap.add_argument("--max_tokens", type=int, default=350)
+    ap.add_argument("--workers", type=int, default=3, help="Parallel workers for LLM calls")
+    ap.add_argument("--cache_dir", type=str, default="./.rag_cache", help="Disk cache for LLM JSON")
     args = ap.parse_args()
 
 
     llm = build_llm(args.llm, args.api_key, timeout=args.timeout, max_tokens=args.max_tokens)
     kb = KB(args.kb, args.industry)
-    pipe = Pipeline(kb, llm, out=args.out, timeout=args.timeout)
+    pipe = Pipeline(kb, llm, out=args.out+"/"+args.industry, timeout=args.timeout)
 
 
     # staged generation with context chaining
+    print("Companies")
     pipe.gen_companies(n=args.companies, industry=args.industry)
-    print("Generated companies")
-    pipe.gen_contacts(industry=args.industry)
-    print("Generated contacts")
-    pipe.gen_deals(industry=args.industry)
-    print("Generated deals")
-    pipe.gen_threads(industry=args.industry)
-    print("Generated threads")
+    print("Contacts")
+    pipe.gen_contacts(industry=args.industry, workers=args.workers, cache_dir=args.cache_dir)
+    print("Deals")
+    pipe.gen_deals(industry=args.industry, workers=args.workers, cache_dir=args.cache_dir)
+    print("Threads")
+    pipe.gen_threads(industry=args.industry, workers=args.workers, cache_dir=args.cache_dir)
     pipe.export()
     print(f"OK: generated staged dataset for industry={args.industry}. Output -> {args.out}")
 

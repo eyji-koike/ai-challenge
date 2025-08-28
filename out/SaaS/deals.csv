@@ -1,0 +1,6 @@
+id,company_id,owner_id,stage,health,value,start_date,close_date
+12345678-1234-1234-1234-123456789012,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,199e0cef-c739-46a4-a87c-92e1421a9c36,Prospecting,Positive,25000,2022-01-15,2022-02-28
+90123456-7890-7890-7890-123456789012,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,199e0cef-c739-46a4-a87c-92e1421a9c36,Qualified,Neutral,50000,2022-02-15,2022-03-31
+2dcdab12-ea44-4369-bf45-a9ebd93a1af4,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,e6ff5970-0df7-43a9-bf62-1850b5e2032b,Prospecting,Positive,12000,2023-03-01,
+c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,e6ff5970-0df7-43a9-bf62-1850b5e2032b,Demo/Presentation,Neutral,25000,2023-02-15,
+8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,e6ff5970-0df7-43a9-bf62-1850b5e2032b,Proposal,Negative,80000,2023-01-20,

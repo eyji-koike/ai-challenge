@@ -1,0 +1,41 @@
+activity_id,company_id,deal_id,tracker,industry
+24810d83-fba2-45bb-a116-cc8b3ae1497e,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,90123456-7890-7890-7890-123456789012,API,SaaS
+0016486d-77ad-49c0-8783-ff7a3a22f2f2,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,90123456-7890-7890-7890-123456789012,pipeline velocity,SaaS
+8d80da82-069b-4676-876f-71e6cde1e1b1,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,90123456-7890-7890-7890-123456789012,pipeline velocity,SaaS
+8d80da82-069b-4676-876f-71e6cde1e1b1,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,90123456-7890-7890-7890-123456789012,API,SaaS
+7c9fe1a1-4702-47ec-b572-3af5584e3de3,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,90123456-7890-7890-7890-123456789012,pipeline velocity,SaaS
+7c9fe1a1-4702-47ec-b572-3af5584e3de3,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,90123456-7890-7890-7890-123456789012,API,SaaS
+825526ad-0004-4934-a7e9-e083496ab7c5,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,2dcdab12-ea44-4369-bf45-a9ebd93a1af4,Salesforce,SaaS
+5672defd-7f35-4adf-9ae4-44ad1600c795,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,2dcdab12-ea44-4369-bf45-a9ebd93a1af4,GDPR,SaaS
+eae350f9-9052-4cdb-a6c2-eeca4308318a,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,2dcdab12-ea44-4369-bf45-a9ebd93a1af4,API,SaaS
+674609ef-1ae3-4924-9084-be6c8be9fd64,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,2dcdab12-ea44-4369-bf45-a9ebd93a1af4,deliverability,SaaS
+513ae322-02c3-4f46-bd84-a1edf7d11c74,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,2dcdab12-ea44-4369-bf45-a9ebd93a1af4,Salesforce,SaaS
+18c87552-f5ed-4654-ad44-df3dc654a479,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,2dcdab12-ea44-4369-bf45-a9ebd93a1af4,deliverability,SaaS
+8c261d34-ed75-4079-aa4a-c89e548015c7,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,2dcdab12-ea44-4369-bf45-a9ebd93a1af4,Salesforce,SaaS
+ed244e7c-ca2d-447b-af6d-c6de93df5db7,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,2dcdab12-ea44-4369-bf45-a9ebd93a1af4,deliverability,SaaS
+e4c9a306-6300-4414-a224-1c4bb2aaaeff,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,API,SaaS
+e4c9a306-6300-4414-a224-1c4bb2aaaeff,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,pipeline velocity,SaaS
+d9da9304-ffd3-4f4e-93d7-f76547b54763,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,SOC2,SaaS
+d9da9304-ffd3-4f4e-93d7-f76547b54763,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,GDPR,SaaS
+48d716f3-64bd-40d5-85d6-aa44086402e0,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,deliverability,SaaS
+2059c04f-9e33-4440-b2a4-6ae13837f208,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,deliverability,SaaS
+608a152d-13d8-4af9-82ae-f3a29b064012,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,pipeline velocity,SaaS
+d5ea10c8-eeff-43d5-bfeb-4d908104e126,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,pipeline velocity,SaaS
+782a73be-420f-420a-9a54-c46fb1408e21,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,API,SaaS
+7aeb9c4e-d7c2-49db-9f5e-84e1ef57c37b,e5c9f2d0-8b6a-43ed-b7ac-fc1cd6f6b3da,12345678-1234-1234-1234-123456789012,API,SaaS
+6b62ace3-5ef2-4793-bc18-b1e78b87baba,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,Salesforce,SaaS
+f843060d-e00d-4fce-9d24-63e0952241ce,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,API,SaaS
+1cb08e03-d110-4d3e-bd0a-35110307905b,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,pipeline velocity,SaaS
+0403944a-38e8-4505-8a25-0eeea6d0b244,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,deliverability,SaaS
+2aa0c107-7dc0-4c67-9896-40f9f3da93d2,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,Salesforce,SaaS
+9a62ee6d-af2b-47fe-ace2-0da839f0dc5a,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,pipeline velocity,SaaS
+2b457db6-9a25-4b97-aa63-4b0bc4d96c55,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,deliverability,SaaS
+568b2c57-f0df-4858-8a11-0e298c088e1c,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,8f7a944d-a6c4-47b1-bd14-f94e0b5ac5aa,Salesforce,SaaS
+1da8fa2a-21fa-45bc-b3e3-d81cd091c0e7,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,Salesforce,SaaS
+4a29f201-8a4a-407c-bb9b-7f2aba3e207c,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,API,SaaS
+6dd51065-0128-4485-953c-1f7cf558859f,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,SOC2,SaaS
+2aa73192-9db0-4d92-8934-a968858bd1d7,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,SaaS,SaaS
+54b9e514-9251-4d65-b980-b2cb99ddcc34,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,Demo,SaaS
+0e42b50c-3843-4735-9c40-1211145d79ea,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,Pricing,SaaS
+c95ce7d3-679b-4ed2-a7af-3537bd418cab,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,API,SaaS
+0063c19c-c570-4df1-b71b-bad1a62da78d,4f6b1a8e-5c3d-43de-9a7d-c37a41b2bdf6,c4a9b85d-d5f1-41d0-b1b4-a5e4d6cbe8a2,Pricing,SaaS
